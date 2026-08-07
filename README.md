@@ -1,3 +1,7 @@
 
 # CRIS — Line Following Robot (LFR) 
-This branch contains the old codes created By RoboICT. Feel Free to use it.
+This branch contains the micro-python version of the LFR code.
+
+## Features
+- PID Algorithm
+- Web-Based PID Tuning
