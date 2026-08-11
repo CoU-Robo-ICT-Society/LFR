@@ -1,18 +1,27 @@
-# OTA Conf
+# --- WiFi Conf ---
 ssid = ""
 password = ""
-serverURL = "192.168.1.101:8080"
-branch = "main"
-fileName = "config.py"
+
+# --- GPIO Conf ---
 builtinLED = 2
-updateGPIO = 5
+stateGPIO = 5
 
-# Main Conf
+# --- Sensor Conf ---
 sensorCount = 6
+sensorPins = [32, 33, 34, 35, 36, 39]             
+sensorThreshold = [2048, 2048, 2048, 2048, 2048, 2048]
 
-Kp = 0
-Ki = 0
-Kd = 0
+# --- Motor Driver Conf ---
+leftForwardPin = 12
+leftBackwardPin = 13
+rightForwardPin = 14
+rightBackwardPin = 15
+leftSpeedPin = 25
+rightSpeedPin = 26
 
+# --- Main / PID Conf ---
+Kp = 1
+Ki = 3
+Kd = 2
 MotorMaxSpeed = 180
 MotorBaseSpeed = 100
